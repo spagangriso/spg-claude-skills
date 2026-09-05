@@ -9,7 +9,7 @@ triggers:
 #   - some-tool
 ---
 
-If to be triggered by specific "commands". add e.g. "You have been activated via the `/skill-name` command." here. Follow the following instructions.
+If to be triggered by specific "commands". add e.g. "You have been activated via the `/skill-name` command. Follow the following instructions." here.
 
 # Skill Title
 
