@@ -1,10 +1,8 @@
 SKILLS_HOME := $(HOME)/.claude/skills
 REPO_DIR    := $(shell pwd)
 
-# All directories at repo root that don't start with _ or . (excludes _template, .git, etc.)
-SKILLS := $(shell find . -maxdepth 1 -mindepth 1 -type d \
-	! -name '_*' ! -name '.*' \
-	| sed 's|^\./||' | sort)
+# Directories at repo root that contain a SKILL.md and don't start with _ or .
+SKILLS := $(sort $(patsubst ./%/SKILL.md,%,$(shell find . -mindepth 2 -maxdepth 2 -name SKILL.md ! -path './_*' ! -path './.*' ! -path '* *')))
 
 .PHONY: install uninstall list help
 

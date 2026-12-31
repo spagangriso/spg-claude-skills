@@ -18,7 +18,7 @@ cp -r _template my-skill-name
 make install
 ```
 
-Any directory at the repo root that doesn't start with `_` or `.` is treated as a skill.
+Any directory at the repo root that contains a `SKILL.md` and doesn't start with `_` or `.` is treated as a skill (no spaces in the name).
 If additional helper code is needed, place it inside a `scripts` folder inside the new skill folder.
 If additional deeper / longer documentation is needed, place it inside `references` inside the new skill folder.
 
