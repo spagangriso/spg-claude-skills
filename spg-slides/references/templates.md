@@ -6,9 +6,9 @@ Same layouts and geometry, different theme colours. The bundled .pptx files are 
 
 | Key | File | Google Slides original | Use |
 |---|---|---|---|
-| `pc` | `assets/template-pc.pptx` | `2026_LBL-ATLAS_PC`, id `1T2Nssp3qPAZV_SGQsZ8R6pmLP5RQkrelUdyJdweDtS0` | Physics Coordination, reports |
-| `research` | `assets/template-research.pptx` | `2026_LBL_Research`, id `1WDFz_gvQXJ8RhacFDExYbha5Wb6slBlXaXeQagCbaBE` | internal reports on other research |
-| `conference` | `assets/template-conference.pptx` | `2026_LBL-ATLAS_Conference`, id `19r1cO2Mw5jLoUJ2_VLKpCRHZIiTFv5qlegv4phyAySA` | conferences and seminars not on Physics Coordination |
+| `pc` | `assets/template-pc.pptx` | `2027_LBL-ATLAS_PC`, id `1T2Nssp3qPAZV_SGQsZ8R6pmLP5RQkrelUdyJdweDtS0` | Physics Coordination, reports |
+| `research` | `assets/template-research.pptx` | `2027_LBL_Research`, id `1WDFz_gvQXJ8RhacFDExYbha5Wb6slBlXaXeQagCbaBE` | internal reports on other research |
+| `conference` | `assets/template-conference.pptx` | `2027_LBL-ATLAS_Conference`, id `19r1cO2Mw5jLoUJ2_VLKpCRHZIiTFv5qlegv4phyAySA` | conferences and seminars not on Physics Coordination |
 
 If Simone changes an original, export it again (Drive `download_file_content`, pptx mime type) over the bundled file and re-check the layout order below.
 
